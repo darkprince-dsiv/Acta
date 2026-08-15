@@ -1,12 +1,12 @@
 # Acta
 
-A calm, private, single-file task manager for people running more than one thing at once.
+A simple, private, single-file task manager for people running more than one thing at once.
 
-Acta lives in one HTML file that runs entirely in your browser. No account, no server, no tracking — your data never leaves your computer. Open the file and start typing (or talking).
+Acta lives in one HTML file that runs entirely in your browser.
 
 ## What it does
 
-- **Tasks** — one calm column per company or project. Type in plain language ("For Bardo, finish the deck by Thursday") and Acta works out the company, the due date, and who it's for. Each column stays a fixed height and scrolls on its own, so a busy company never pushes the others down the page.
+- **Tasks** — one calm column per company or project. Type in plain language ("For xxx, finish the deck by Thursday") and Acta works out the company, the due date, and who it's for. Each column stays a fixed height and scrolls on its own, so a busy company never pushes the others down the page.
 - **Calendar** — a week view of everything due, color-coded by company. Step through one week at a time.
 - **Flows** — step-by-step sequences where each step unlocks only after you finish the one before it. Set a flow to repeat (daily, weekly, or monthly) — like a weekly gym routine — and restart it with one tap.
 - **Owed** — a simple ledger of what you owe people and what they owe you.
